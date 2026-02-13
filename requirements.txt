@@ -1,0 +1,16 @@
+# El Pais Opinion Scraper - Python Dependencies
+# Install: pip install -r requirements.txt
+# Python : 3.10+
+
+# Selenium (includes its own built-in driver manager since 4.6)
+selenium==4.18.1
+
+# HTTP client (image downloads + Google Cloud Translate API)
+requests==2.31.0
+urllib3==2.2.1
+
+# Translation - Google Translate (free, no API key needed)
+googletrans==4.0.0rc1
+
+# Environment / Config
+python-dotenv==1.0.1
